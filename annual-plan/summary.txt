@@ -1,0 +1,8 @@
+Training: 2024-03-01 to 2025-03-23
+Forecast: 2026-12-14 to 2027-12-13
+Selected model: weekday with monthly adjustment
+Backtest: 8 weeks, mean weekly absolute error summed across products
+Weekday average: 48.97 units; monthly adjustment: 47.22 units
+Staffing: 2 drinks per staff-hour, minimum 1 on duty
+Stock buffer: 10%
+Busiest forecast month by drinks per day: 2027-02

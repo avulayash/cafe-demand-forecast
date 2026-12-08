@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "a757b228061803e1c625",
+  "position": {
+    "x": 24,
+    "y": 396,
+    "width": 260,
+    "height": 300,
+    "z": 396,
+    "tabOrder": 396
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hourly"
+                    }
+                  },
+                  "Property": "Weekday"
+                }
+              },
+              "queryRef": "Hourly.Weekday",
+              "nativeQueryRef": "Weekday",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Day of week'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

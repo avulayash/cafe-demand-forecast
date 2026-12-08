@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "b48946e48d3e5b42e992",
+  "position": {
+    "x": 24,
+    "y": 102,
+    "width": 296,
+    "height": 108,
+    "z": 102,
+    "tabOrder": 102
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Monthly"
+                    }
+                  },
+                  "Property": "Drinks forecast"
+                }
+              },
+              "queryRef": "Monthly.Drinks forecast",
+              "nativeQueryRef": "Drinks forecast",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Drinks forecast'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

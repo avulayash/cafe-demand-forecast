@@ -1,0 +1,137 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "3237e10f108cee4398e9",
+  "position": {
+    "x": 300,
+    "y": 414,
+    "width": 956,
+    "height": 282,
+    "z": 414,
+    "tabOrder": 414
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Weekly"
+                    }
+                  },
+                  "Property": "Week starts"
+                }
+              },
+              "queryRef": "Weekly.Week starts",
+              "nativeQueryRef": "Week starts",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Weekly"
+                    }
+                  },
+                  "Property": "Week ends"
+                }
+              },
+              "queryRef": "Weekly.Week ends",
+              "nativeQueryRef": "Week ends",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Weekly"
+                    }
+                  },
+                  "Property": "Drink"
+                }
+              },
+              "queryRef": "Weekly.Drink",
+              "nativeQueryRef": "Drink",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Weekly"
+                    }
+                  },
+                  "Property": "Expected units"
+                }
+              },
+              "queryRef": "Weekly.Expected units",
+              "nativeQueryRef": "Expected units",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Weekly"
+                    }
+                  },
+                  "Property": "Buffered stock target"
+                }
+              },
+              "queryRef": "Weekly.Buffered stock target",
+              "nativeQueryRef": "Buffered stock target",
+              "active": true
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Weekly"
+                  }
+                },
+                "Property": "Week starts"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Weekly stock list'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

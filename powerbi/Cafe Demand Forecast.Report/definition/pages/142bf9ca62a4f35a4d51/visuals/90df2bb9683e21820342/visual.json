@@ -1,0 +1,111 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "90df2bb9683e21820342",
+  "position": {
+    "x": 300,
+    "y": 102,
+    "width": 956,
+    "height": 298,
+    "z": 102,
+    "tabOrder": 102
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Weekly"
+                    }
+                  },
+                  "Property": "Drink"
+                }
+              },
+              "queryRef": "Weekly.Drink",
+              "nativeQueryRef": "Drink",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Weekly"
+                    }
+                  },
+                  "Property": "Expected units"
+                }
+              },
+              "queryRef": "Weekly.Expected units",
+              "nativeQueryRef": "Expected units",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Weekly"
+                    }
+                  },
+                  "Property": "Buffered stock target"
+                }
+              },
+              "queryRef": "Weekly.Buffered stock target",
+              "nativeQueryRef": "Buffered stock target",
+              "active": true
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Weekly"
+                  }
+                },
+                "Property": "Buffered stock target"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Expected demand and stock target by drink'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "4ac957eb88956d6b9b4e",
+  "displayName": "Annual outlook",
+  "displayOption": "FitToPage",
+  "width": 1280,
+  "height": 720
+}

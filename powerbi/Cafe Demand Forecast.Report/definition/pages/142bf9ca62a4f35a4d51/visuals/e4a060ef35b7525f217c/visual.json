@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "e4a060ef35b7525f217c",
+  "position": {
+    "x": 24,
+    "y": 396,
+    "width": 260,
+    "height": 300,
+    "z": 396,
+    "tabOrder": 396
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Weekly"
+                    }
+                  },
+                  "Property": "Drink"
+                }
+              },
+              "queryRef": "Weekly.Drink",
+              "nativeQueryRef": "Drink",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Drink'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

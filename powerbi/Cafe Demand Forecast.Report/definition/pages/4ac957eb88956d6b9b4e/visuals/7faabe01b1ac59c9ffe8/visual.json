@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "7faabe01b1ac59c9ffe8",
+  "position": {
+    "x": 648,
+    "y": 102,
+    "width": 296,
+    "height": 108,
+    "z": 102,
+    "tabOrder": 102
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Monthly"
+                    }
+                  },
+                  "Property": "Planned staff-hours"
+                }
+              },
+              "queryRef": "Monthly.Planned staff-hours",
+              "nativeQueryRef": "Planned staff-hours",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Planned staff-hours'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
